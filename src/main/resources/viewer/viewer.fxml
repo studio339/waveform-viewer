@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="viewer.ViewerController">
+  <top>
+    <ToolBar>
+      <Label text="Capture length (samples)"/>
+      <ChoiceBox fx:id="length"/>
+      <Button text="Acquire" onAction="#nextCapture"/>
+    </ToolBar>
+  </top>
+  <center>
+    <LineChart fx:id="chart" animated="false" createSymbols="false">
+      <xAxis><NumberAxis label="Time (ms)" animated="false"/></xAxis>
+      <yAxis><NumberAxis label="Signal (V)" autoRanging="false" lowerBound="0" upperBound="2.5" tickUnit="0.5"/></yAxis>
+    </LineChart>
+  </center>
+</BorderPane>
